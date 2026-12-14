@@ -1,0 +1,49 @@
+---
+title: "Transformation Plan Document"
+date: "{{meta.date}}"
+author: "{{meta.author}}"
+status: "{{meta.status}}"
+version: "{{meta.version}}"
+---
+
+# Transformation Plan Document
+
+{{#if meta.description}}
+> {{meta.description}}
+{{/if}}
+
+| Property | Value |
+|----------|-------|
+| Date | {{meta.date}} |
+| Author | {{meta.author}} |
+| Status | {{meta.status}} |
+| Version | {{meta.version}} |
+| Metamodel | SAP LeanIX Meta Model v4 |
+
+---
+
+## 1. Capability Map
+
+Business capabilities and their supporting applications.
+
+### Capabilities
+
+| Capability | Description | Application | Organization |
+|------------|-------------|-------------|--------------|
+{{#each capabilityMap}}
+| {{this.capabilityLabel}} | {{this.description}} | {{this.applicationLabel}} | {{this.orgLabel}} |
+{{/each}}
+
+---
+
+## 2. Transformation Roadmap
+
+Strategic objectives, initiatives, and their impact on applications.
+
+### Objectives & Initiatives
+
+| Objective | Initiative | Impacted Application |
+|-----------|------------|---------------------|
+{{#each transformationRoadmap}}
+| {{this.objectiveLabel}} | {{this.initiativeLabel}} | {{this.applicationLabel}} |
+{{/each}}

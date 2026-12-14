@@ -1,0 +1,63 @@
+---
+title: "Application Portfolio Report"
+date: "{{meta.date}}"
+author: "{{meta.author}}"
+status: "{{meta.status}}"
+version: "{{meta.version}}"
+---
+
+# Application Portfolio Report
+
+{{#if meta.description}}
+> {{meta.description}}
+{{/if}}
+
+| Property | Value |
+|----------|-------|
+| Date | {{meta.date}} |
+| Author | {{meta.author}} |
+| Status | {{meta.status}} |
+| Version | {{meta.version}} |
+| Metamodel | SAP LeanIX Meta Model v4 |
+
+---
+
+## 1. Application Portfolio
+
+Catalog of applications with business capability alignment and ownership.
+
+### Applications
+
+| Application | Type | Capability | Organization | Description |
+|-------------|------|------------|--------------|-------------|
+{{#each applicationPortfolio}}
+| {{this.label}} | {{this.type}} | {{this.capability}} | {{this.organization}} | {{this.description}} |
+{{/each}}
+
+---
+
+## 2. Technology Landscape
+
+IT components, technology categories, platforms, and providers.
+
+### Technology Stack
+
+| Component | Type | Category | Provider | Description |
+|-----------|------|----------|----------|-------------|
+{{#each technologyLandscape}}
+| {{this.label}} | {{this.type}} | {{this.category}} | {{this.provider}} | {{this.description}} |
+{{/each}}
+
+---
+
+## 3. Interface Map
+
+Application interfaces and data object exchanges.
+
+### Interfaces
+
+| Interface | Provider | Consumer | Data Object | Description |
+|-----------|----------|----------|-------------|-------------|
+{{#each interfaceMap}}
+| {{this.interfaceLabel}} | {{this.providerLabel}} | {{this.consumerLabel}} | {{this.dataObject}} | {{this.description}} |
+{{/each}}

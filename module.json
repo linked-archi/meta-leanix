@@ -1,0 +1,63 @@
+{
+  "id": "meta-leanix",
+  "requires": [
+    "meta-core",
+    "meta-extensions"
+  ],
+  "assets": [
+    {
+      "file": "leanIX-deliverable-templates.ttl",
+      "namespace": "https://meta.linked.archi/leanix/deliverable-templates#"
+    },
+    {
+      "file": "leanIX-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/leanix/metamodel#"
+    },
+    {
+      "file": "leanIX-notation.ttl",
+      "namespace": "https://meta.linked.archi/leanix/notation#"
+    },
+    {
+      "file": "leanIX-shapes.ttl",
+      "namespace": "https://meta.linked.archi/leanix/shapes#"
+    },
+    {
+      "file": "leanIX-tax.ttl",
+      "namespace": "https://meta.linked.archi/leanix/tax#"
+    },
+    {
+      "file": "leanIX-v3-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/leanix/v3/metamodel#"
+    },
+    {
+      "file": "leanIX-v3-notation.ttl",
+      "namespace": "https://meta.linked.archi/leanix/v3/notation#"
+    },
+    {
+      "file": "leanIX-v3-onto.ttl",
+      "namespace": "https://meta.linked.archi/leanix/v3/onto#"
+    },
+    {
+      "file": "leanIX-v3-tax.ttl",
+      "namespace": "https://meta.linked.archi/leanix/v3/tax#"
+    },
+    {
+      "file": "leanIX-v4-onto.ttl",
+      "namespace": "https://meta.linked.archi/leanix/onto#"
+    },
+    {
+      "file": "leanIX-viewpoints.ttl",
+      "namespace": "https://meta.linked.archi/leanix/viewpoints#"
+    }
+  ],
+  "staticAssets": [
+    {
+      "directory": "icons/glyphs",
+      "mount": "/leanix/icons/glyphs/"
+    }
+  ],
+  "files": [
+    "templates/application-portfolio-report.md.hbs",
+    "templates/transformation-plan-document.md.hbs"
+  ]
+}
