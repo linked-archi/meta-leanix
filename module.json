@@ -19,7 +19,13 @@
     },
     {
       "file": "leanIX-shapes.ttl",
-      "namespace": "https://meta.linked.archi/leanix/shapes#"
+      "namespace": "https://meta.linked.archi/leanix/shapes#",
+      "previousVersions": [
+        {
+          "version": "0.2.0",
+          "file": "versions/0.2.0/leanIX-shapes.ttl"
+        }
+      ]
     },
     {
       "file": "leanIX-tax.ttl",
