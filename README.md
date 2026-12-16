@@ -288,6 +288,10 @@ application that answers `200` for paths that do not exist.
 - [Linked.Archi Core Ontology](https://meta.linked.archi/core)
 - [Design Decisions](https://meta.linked.archi/docs/guide/design-decisions/)
 
+## Contributing
+
+Changes follow the [contributor rules](https://github.com/linked-archi/meta-index/blob/main/AGENTS.md) of `meta-index`, which validates these files and builds [meta.linked.archi](https://meta.linked.archi/) from them.
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
