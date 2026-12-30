@@ -39,7 +39,7 @@ When to use same-IRI versioning (ArchiMate approach) vs separate namespaces (Lea
 
 | File | Version | Status | Description |
 |---|---|---|---|
-| `leanIX-v4-onto.ttl` | 4.2.0 | **Current** | 15 fact sheet types, 28 documented subtypes + 21 relationship types (three-declaration pattern) + the fact sheet attributes |
+| `leanIX-v4-onto.ttl` | 4.3.1 | **Current** | 15 fact sheet types, 28 documented subtypes + 21 relationship types (three-declaration pattern) + the fact sheet attributes |
 | `leanIX-v3-onto.ttl` | 3.0.0 | Deprecated | v3 fact sheet types, elements only |
 | `leanIX-metamodel.ttl` | 0.2.0 | Current | v4 manifest, and home of the version-free `lmmmm:LeanIXFramework` |
 | `leanIX-v3-metamodel.ttl` | 0.1.0 | Current | v3 manifest — what a v3-shaped workspace conforms to |
@@ -158,7 +158,7 @@ A few notes on where a LeanIX export and a naive reading of the meta model part 
 ## Fact Sheet Attributes
 
 A fact sheet is mostly attributes. Those that already have a published home keep it — `id` is
-`skos:notation`, `displayName` is a language-tagged `skos:prefLabel`, `description` is
+`dcterms:identifier`, `displayName` is a language-tagged `skos:prefLabel`, `description` is
 `skos:definition`, `createdAt`/`updatedAt` are `dcterms:created`/`dcterms:modified` — and the rest are
 declared here:
 

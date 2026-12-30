@@ -37,15 +37,17 @@ Transformation, Business, Application & Data, and Technical architecture layers.
 Relationships follow the Linked.Archi qualified relationship pattern. This is not an
 official SAP document.'''@en ;
     dcterms:created               "2025-01-01"^^xsd:date ;
-    dcterms:modified              "2026-11-22"^^xsd:date ;
+    dcterms:modified              "2026-12-30"^^xsd:date ;
     dcterms:publisher                  "Linked.Archi"@en,
                                   <https://linked.archi> ;
     dcterms:creator               "Kalin Maldzhanski"^^xsd:string ;
     bibo:status                   "draft" ;
     owl:versionIRI                <https://meta.linked.archi/leanix/onto/v4#> ;
-    owl:versionInfo               "4.3.0"@en ;
+    owl:versionInfo               "4.3.1"@en ;
     owl:priorVersion              <https://meta.linked.archi/leanix/v3/onto#> ;
-    skos:changeNote               '''4.3.0 (2026-11-22): :uses is a subproperty of the core's arch:dependsOn (core 0.7.0),
+    skos:changeNote               '''4.3.1 (2026-12-30): the id of a fact sheet and of a tag is its dcterms:identifier, which
+the Linked.Archi converters write since their release 1.4.0. The texts said skos:notation before. No term changes.'''@en ,
+                                  '''4.3.0 (2026-11-22): :uses is a subproperty of the core's arch:dependsOn (core 0.7.0),
 from the fact sheet that uses to the one used, so a question about dependencies follows it with the core's
 and other languages' (DD-44).'''@en ;
     skos:editorialNote
@@ -1250,7 +1252,7 @@ relationship with whole-part semantics this one does not assert.'''@en ;
 #
 #   LeanIX field          term used instead
 #   ───────────────────── ──────────────────────────────────────────────
-#   id                    skos:notation
+#   id                    dcterms:identifier
 #   displayName           skos:prefLabel, language-tagged (DD-24)
 #   name                  skos:altLabel
 #   description           skos:definition
@@ -1534,7 +1536,7 @@ is no set to enumerate. Many-valued — one subscription can cover several roles
     skos:scopeNote  '''A node because the group is what makes the name mean anything: "Cloud" in a
 Hosting group and "Cloud" in a Strategy group are different tags, and a bare name loses that.
 
-The tag's own identifier belongs on this node as skos:notation, the same term a fact sheet's id uses.
+The tag's own identifier belongs on this node as dcterms:identifier, the same term a fact sheet's id uses.
 A tag with no group is normal — LeanIX allows ungrouped tags — so :tagGroup is optional.'''@en ;
 .
 
